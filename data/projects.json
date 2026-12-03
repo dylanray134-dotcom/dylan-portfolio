@@ -67,136 +67,6 @@
       }
     },
     {
-      "id": "polaris",
-      "name": "Polaris",
-      "short": "Interactive 3D star atlas and solar system explorer.",
-      "description": "Browse the sky, open realistic star and planet close-ups, keep an exploration log, and sync progress when signed in. Web PWA plus native iOS (on the App Store) and Android internal testing.",
-      "links": [
-        {
-          "label": "App Store",
-          "url": "https://apps.apple.com/us/app/polaris-star-atlas/id6811066772"
-        },
-        {
-          "label": "Polaris on the web",
-          "url": "https://polaris-b65ad.web.app/"
-        },
-        {
-          "label": "GitHub (iOS)",
-          "url": "https://github.com/dylanray134-dotcom/polaris-ios"
-        },
-        {
-          "label": "GitHub (web)",
-          "url": "https://github.com/dylanray134-dotcom/polaris-pwa"
-        }
-      ],
-      "logo": "logos/polaris.png",
-      "tags": [
-        "Web",
-        "PWA",
-        "iOS",
-        "Android"
-      ],
-      "privacy": {
-        "summary": "Sign-in optional (Google and/or Sign in with Apple). Signed-in users sync exploration log / discovered stars to Firebase. Guest use needs no account. No advertising use of auth.",
-        "collects": [
-          "Optional account identifiers from Google/Apple (Hide My Email supported)",
-          "Exploration log / discovered stars when signed in",
-          "Standard Firebase Hosting logs"
-        ],
-        "does_not": [
-          "Require an account to explore",
-          "Use Sign in with Apple/Google for ads or tracking",
-          "Sell personal data"
-        ]
-      }
-    },
-    {
-      "id": "latch",
-      "name": "Latch Lock Sounds",
-      "short": "Generate original Tesla lock chimes and download LockChime.wav.",
-      "description": "Play, generate, and download original lock-chime sounds (44.1 kHz, 16-bit PCM mono) on web and iOS, including a USB Boombox path for the car.",
-      "links": [
-        {
-          "label": "App Store",
-          "url": "https://apps.apple.com/us/app/latch-lock-sounds/id6810968382"
-        },
-        {
-          "label": "Latch on the web",
-          "url": "https://latch-lock-dylan.web.app"
-        },
-        {
-          "label": "Privacy policy",
-          "url": "https://latch-lock-dylan.web.app/privacy"
-        },
-        {
-          "label": "GitHub (web)",
-          "url": "https://github.com/dylanray134-dotcom/latch-lock-sounds"
-        },
-        {
-          "label": "GitHub (iOS)",
-          "url": "https://github.com/dylanray134-dotcom/latch-ios"
-        }
-      ],
-      "logo": "logos/latch.png",
-      "existing_privacy_url": "https://latch-lock-dylan.web.app/privacy",
-      "tags": [
-        "Web",
-        "iOS",
-        "Audio"
-      ],
-      "privacy": {
-        "summary": "Synthesis is on-device in the browser. No accounts, analytics, ads, or location. Generated audio is not uploaded. Mirror https://latch-lock-dylan.web.app/privacy.",
-        "collects": [
-          "Ordinary Firebase Hosting connection data",
-          "Google Fonts requests"
-        ],
-        "does_not": [
-          "Accounts",
-          "Analytics/ads/tracking pixels",
-          "Location",
-          "Upload of generated audio"
-        ]
-      }
-    },
-    {
-      "id": "hours-tracker",
-      "name": "Hours Tracker",
-      "short": "Track jobs, hours, and pay \u2014 web PWA and native iOS.",
-      "description": "Weekly and monthly timesheets with Google sign-in, private per-account Firestore data, clock in/out, history, reports, and CSV/Excel/PDF export. Web companion at hours-tracker-dylan.web.app; native iOS on TestFlight (internal).",
-      "links": [
-        {
-          "label": "Open web app",
-          "url": "https://hours-tracker-dylan.web.app"
-        },
-        {
-          "label": "GitHub (iOS)",
-          "url": "https://github.com/dylanray134-dotcom/hours-tracker-ios"
-        },
-        {
-          "label": "GitHub (web)",
-          "url": "https://github.com/dylanray134-dotcom/hours-tracker-web"
-        }
-      ],
-      "logo": "logos/hours-tracker.png",
-      "tags": [
-        "Web",
-        "PWA",
-        "iOS"
-      ],
-      "privacy": {
-        "summary": "Google Sign-In keeps jobs, hours, notes, and pay private to your account in Firestore. No public TestFlight join to advertise.",
-        "collects": [
-          "Google account identity",
-          "Jobs, hours, pay, notes you enter"
-        ],
-        "does_not": [
-          "Share your hours with other users",
-          "Sell personal data",
-          "Third-party ads"
-        ]
-      }
-    },
-    {
       "id": "location-tracker",
       "name": "Personal Location Tracker",
       "short": "Map-first visit tracker with geofences, categories, and exports.",
@@ -280,43 +150,132 @@
       }
     },
     {
-      "id": "finance",
-      "name": "Finance",
-      "short": "Personal finance on iPhone: balances, spending, budgets, and subscriptions.",
-      "description": "Finance is a native iPhone app for one person\u2019s ledger. It shows account balances, spending by day, week, month, and year, and category totals. You can search transactions, import a bank-statement CSV, set monthly budgets, and see repeating charges. Notes about the ledger are computed on the device. On iOS 26 the interface uses Liquid Glass. It ships with a sample ledger so it works with no bank connected.",
-      "links": [],
-      "logo": "logos/finance.png",
-      "tags": [
-        "iOS",
-        "SwiftUI",
-        "personal finance"
+      "id": "polaris",
+      "name": "Polaris",
+      "short": "Interactive 3D star atlas and solar system explorer.",
+      "description": "Browse the sky, open realistic star and planet close-ups, keep an exploration log, and sync progress when signed in. Web PWA plus native iOS (on the App Store) and Android internal testing.",
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/polaris-star-atlas/id6811066772"
+        },
+        {
+          "label": "Polaris on the web",
+          "url": "https://polaris-b65ad.web.app/"
+        },
+        {
+          "label": "GitHub (iOS)",
+          "url": "https://github.com/dylanray134-dotcom/polaris-ios"
+        },
+        {
+          "label": "GitHub (web)",
+          "url": "https://github.com/dylanray134-dotcom/polaris-pwa"
+        }
       ],
-      "features": [
-        "Account balances and net worth",
-        "Spending for the day, week, month, and year, with category totals and a chart",
-        "Search by merchant, category, notes, or amount",
-        "Import a statement CSV, and skip rows that are already there",
-        "Monthly budgets with an over-budget mark",
-        "Repeating charges, with confirm or ignore",
-        "On-device notes from the ledger, not a cloud model",
-        "Liquid Glass on iOS 26, and a simpler material on earlier iOS"
+      "logo": "logos/polaris.png",
+      "tags": [
+        "Web",
+        "PWA",
+        "iOS",
+        "Android"
       ],
       "privacy": {
-        "summary": "Finance keeps one person\u2019s ledger on the iPhone. If the store is empty at launch, it writes a fictional sample ledger, which is not your banks. CSV import stays on the device. The app tries to copy the ledger into your private iCloud database, but this build does not promise that sync completes, so the ledger may stay on the phone only. It does not link a bank, sign you in with Google, or send the ledger to a Finance account server. This portfolio does not collect finance data.",
+        "summary": "Sign-in optional (Google and/or Sign in with Apple). Signed-in users sync exploration log / discovered stars to Firebase. Guest use needs no account. No advertising use of auth.",
         "collects": [
-          "On the phone: account name, institution label, last-four mask, account type, balance, and credit limit",
-          "Transactions, monthly category budgets, and subscriptions stored with the ledger",
-          "Spending suggestions calculated on the device from the ledger",
-          "A statement CSV read on the device and not uploaded",
-          "A private iCloud copy of the ledger, only if iCloud attaches"
+          "Optional account identifiers from Google/Apple (Hide My Email supported)",
+          "Exploration log / discovered stars when signed in",
+          "Standard Firebase Hosting logs"
         ],
         "does_not": [
-          "Link a bank or send bank data anywhere",
-          "Sign you in with Google or create an account",
-          "Promise that iCloud sync works on this build",
-          "Send suggestions to an AI service",
-          "Use ads, tracking, analytics, location, contacts, camera, photos, or the microphone",
-          "Collect finance data on this portfolio"
+          "Require an account to explore",
+          "Use Sign in with Apple/Google for ads or tracking",
+          "Sell personal data"
+        ]
+      }
+    },
+    {
+      "id": "hours-tracker",
+      "name": "Hours Tracker",
+      "short": "Track jobs, hours, and pay \u2014 web PWA and native iOS.",
+      "description": "Weekly and monthly timesheets with Google sign-in, private per-account Firestore data, clock in/out, history, reports, and CSV/Excel/PDF export. Web companion at hours-tracker-dylan.web.app; native iOS on TestFlight (internal).",
+      "links": [
+        {
+          "label": "Open web app",
+          "url": "https://hours-tracker-dylan.web.app"
+        },
+        {
+          "label": "GitHub (iOS)",
+          "url": "https://github.com/dylanray134-dotcom/hours-tracker-ios"
+        },
+        {
+          "label": "GitHub (web)",
+          "url": "https://github.com/dylanray134-dotcom/hours-tracker-web"
+        }
+      ],
+      "logo": "logos/hours-tracker.png",
+      "tags": [
+        "Web",
+        "PWA",
+        "iOS"
+      ],
+      "privacy": {
+        "summary": "Google Sign-In keeps jobs, hours, notes, and pay private to your account in Firestore. No public TestFlight join to advertise.",
+        "collects": [
+          "Google account identity",
+          "Jobs, hours, pay, notes you enter"
+        ],
+        "does_not": [
+          "Share your hours with other users",
+          "Sell personal data",
+          "Third-party ads"
+        ]
+      }
+    },
+    {
+      "id": "latch",
+      "name": "Latch Lock Sounds",
+      "short": "Generate original Tesla lock chimes and download LockChime.wav.",
+      "description": "Play, generate, and download original lock-chime sounds (44.1 kHz, 16-bit PCM mono) on web and iOS, including a USB Boombox path for the car.",
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/latch-lock-sounds/id6810968382"
+        },
+        {
+          "label": "Latch on the web",
+          "url": "https://latch-lock-dylan.web.app"
+        },
+        {
+          "label": "Privacy policy",
+          "url": "https://latch-lock-dylan.web.app/privacy"
+        },
+        {
+          "label": "GitHub (web)",
+          "url": "https://github.com/dylanray134-dotcom/latch-lock-sounds"
+        },
+        {
+          "label": "GitHub (iOS)",
+          "url": "https://github.com/dylanray134-dotcom/latch-ios"
+        }
+      ],
+      "logo": "logos/latch.png",
+      "existing_privacy_url": "https://latch-lock-dylan.web.app/privacy",
+      "tags": [
+        "Web",
+        "iOS",
+        "Audio"
+      ],
+      "privacy": {
+        "summary": "Synthesis is on-device in the browser. No accounts, analytics, ads, or location. Generated audio is not uploaded. Mirror https://latch-lock-dylan.web.app/privacy.",
+        "collects": [
+          "Ordinary Firebase Hosting connection data",
+          "Google Fonts requests"
+        ],
+        "does_not": [
+          "Accounts",
+          "Analytics/ads/tracking pixels",
+          "Location",
+          "Upload of generated audio"
         ]
       }
     },
@@ -363,6 +322,47 @@
           "Use analytics, ads, or third-party SDKs",
           "Send anything off the phone in the current TestFlight build",
           "Use the camera or Photos for anything other than capturing the menu"
+        ]
+      }
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "short": "Personal finance on iPhone: balances, spending, budgets, and subscriptions.",
+      "description": "Finance is a native iPhone app for one person\u2019s ledger. It shows account balances, spending by day, week, month, and year, and category totals. You can search transactions, import a bank-statement CSV, set monthly budgets, and see repeating charges. Notes about the ledger are computed on the device. On iOS 26 the interface uses Liquid Glass. It ships with a sample ledger so it works with no bank connected.",
+      "links": [],
+      "logo": "logos/finance.png",
+      "tags": [
+        "iOS",
+        "SwiftUI",
+        "personal finance"
+      ],
+      "features": [
+        "Account balances and net worth",
+        "Spending for the day, week, month, and year, with category totals and a chart",
+        "Search by merchant, category, notes, or amount",
+        "Import a statement CSV, and skip rows that are already there",
+        "Monthly budgets with an over-budget mark",
+        "Repeating charges, with confirm or ignore",
+        "On-device notes from the ledger, not a cloud model",
+        "Liquid Glass on iOS 26, and a simpler material on earlier iOS"
+      ],
+      "privacy": {
+        "summary": "Finance keeps one person\u2019s ledger on the iPhone. If the store is empty at launch, it writes a fictional sample ledger, which is not your banks. CSV import stays on the device. The app tries to copy the ledger into your private iCloud database, but this build does not promise that sync completes, so the ledger may stay on the phone only. It does not link a bank, sign you in with Google, or send the ledger to a Finance account server. This portfolio does not collect finance data.",
+        "collects": [
+          "On the phone: account name, institution label, last-four mask, account type, balance, and credit limit",
+          "Transactions, monthly category budgets, and subscriptions stored with the ledger",
+          "Spending suggestions calculated on the device from the ledger",
+          "A statement CSV read on the device and not uploaded",
+          "A private iCloud copy of the ledger, only if iCloud attaches"
+        ],
+        "does_not": [
+          "Link a bank or send bank data anywhere",
+          "Sign you in with Google or create an account",
+          "Promise that iCloud sync works on this build",
+          "Send suggestions to an AI service",
+          "Use ads, tracking, analytics, location, contacts, camera, photos, or the microphone",
+          "Collect finance data on this portfolio"
         ]
       }
     }
