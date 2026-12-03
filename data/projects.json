@@ -236,12 +236,8 @@
       "id": "dfw-radar",
       "name": "DFW Radar",
       "short": "Live WFAA metro radar for Dallas\u2013Fort Worth.",
-      "description": "Full-screen DFW metro radar and local weather. Landscape WFAA MyOwnRadar layers, playback, clutter filter, location-based conditions, and settings that remember zoom, speed, and region. Web PWA plus the native iOS app on the App Store.",
+      "description": "Full-screen DFW metro radar and local weather. Landscape WFAA MyOwnRadar layers, playback, clutter filter, location-based conditions, and settings that remember zoom, speed, and region. Web PWA today, with the native iOS app coming soon to the App Store.",
       "links": [
-        {
-          "label": "App Store",
-          "url": "https://apps.apple.com/us/app/id6813119955"
-        },
         {
           "label": "Open web app",
           "url": "https://dfw-radar.vercel.app"
