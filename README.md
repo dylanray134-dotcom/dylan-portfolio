@@ -58,6 +58,7 @@ Sign in first with `firebase login` if the CLI is not already authenticated. Thi
 - `/privacy/[id]` for each public project, plus `/privacy` for this site
 - Web app manifest, icons, theme color, and a service worker so the site can be added to a home screen
 - Projects are listed in `data/projects.json`
+- Link order on every project: App Store first (primary button), then the web app, then other links (privacy, GitHub). `lib/projects.ts` enforces this order regardless of data order, and project cards show the App Store and web links in that order
 
 Latch Lock Sounds also links to the live policy at [latch-lock-dylan.web.app/privacy](https://latch-lock-dylan.web.app/privacy).
 

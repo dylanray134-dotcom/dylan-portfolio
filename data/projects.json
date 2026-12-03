@@ -29,12 +29,12 @@
       "description": "Browse Honda motorcycles sold in the US by year and model. Verified factory colors with matching photos, search, compare, favorites, request a bike, and Home Screen / PWA install. Not an official Honda product. Native iOS companion on the App Store.",
       "links": [
         {
-          "label": "Motorcycle Catalog on the web",
-          "url": "https://honda.motorcycle-catalog.here.now/"
-        },
-        {
           "label": "App Store",
           "url": "https://apps.apple.com/us/app/motorcycle-catalog/id6811076375"
+        },
+        {
+          "label": "Motorcycle Catalog on the web",
+          "url": "https://honda.motorcycle-catalog.here.now/"
         },
         {
           "label": "GitHub (web)",
@@ -73,12 +73,12 @@
       "description": "Browse the sky, open realistic star and planet close-ups, keep an exploration log, and sync progress when signed in. Web PWA plus native iOS (on the App Store) and Android internal testing.",
       "links": [
         {
-          "label": "Polaris on the web",
-          "url": "https://polaris-b65ad.web.app/"
-        },
-        {
           "label": "App Store",
           "url": "https://apps.apple.com/us/app/polaris-star-atlas/id6811066772"
+        },
+        {
+          "label": "Polaris on the web",
+          "url": "https://polaris-b65ad.web.app/"
         },
         {
           "label": "GitHub (iOS)",
@@ -117,12 +117,12 @@
       "description": "Play, generate, and download original lock-chime sounds (44.1 kHz, 16-bit PCM mono) on web and iOS, including a USB Boombox path for the car.",
       "links": [
         {
-          "label": "Latch on the web",
-          "url": "https://latch-lock-dylan.web.app"
-        },
-        {
           "label": "App Store",
           "url": "https://apps.apple.com/us/app/latch-lock-sounds/id6810968382"
+        },
+        {
+          "label": "Latch on the web",
+          "url": "https://latch-lock-dylan.web.app"
         },
         {
           "label": "Privacy policy",
@@ -236,8 +236,12 @@
       "id": "dfw-radar",
       "name": "DFW Radar",
       "short": "Live WFAA metro radar for Dallas\u2013Fort Worth.",
-      "description": "Full-screen DFW metro radar and local weather. Landscape WFAA MyOwnRadar layers, playback, clutter filter, location-based conditions, and settings that remember zoom, speed, and region. Web PWA plus native iOS (TestFlight internal).",
+      "description": "Full-screen DFW metro radar and local weather. Landscape WFAA MyOwnRadar layers, playback, clutter filter, location-based conditions, and settings that remember zoom, speed, and region. Web PWA plus the native iOS app on the App Store.",
       "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/id6813119955"
+        },
         {
           "label": "Open web app",
           "url": "https://dfw-radar.vercel.app"

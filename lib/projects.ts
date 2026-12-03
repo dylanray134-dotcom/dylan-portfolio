@@ -26,13 +26,31 @@ export type Project = {
 
 type RawProject = (typeof raw.projects)[number];
 
+/**
+ * Link order for every project: App Store first, then the web app, then other
+ * links (privacy, GitHub, ...). The sort is stable, so data order breaks ties.
+ */
+function linkRank(url: string) {
+  if (isAppStoreLink(url)) return 0;
+  if (isGitHubLink(url)) return 3;
+  if (isPrivacyLink(url) || /\/privacy(\/|$)/.test(url)) return 2;
+  return 1;
+}
+
+function orderLinks(links: ProjectLink[]) {
+  return links
+    .map((link, index) => ({ link, index }))
+    .sort((a, b) => linkRank(a.link.url) - linkRank(b.link.url) || a.index - b.index)
+    .map(({ link }) => link);
+}
+
 function toProject(project: RawProject): Project {
   return {
     id: project.id,
     name: project.name,
     short: project.short,
     description: project.description,
-    links: project.links.map((link) => ({ label: link.label, url: link.url })),
+    links: orderLinks(project.links.map((link) => ({ label: link.label, url: link.url }))),
     logo: project.logo,
     tags: [...project.tags],
     privacy: {
@@ -118,22 +136,17 @@ export function isAppStoreLink(url: string) {
 
 /**
  * Card actions. A live product link wins over GitHub and over a privacy URL.
- * When an App Store link is also listed, keep the browser link first and the
- * store link second so the web app stays visible.
+ * The App Store link comes first (primary), followed by the web app link.
  */
 export function cardLinks(project: Project) {
   const productLinks = project.links.filter(
     (link) => !isGitHubLink(link.url) && !isPrivacyLink(link.url),
   );
   if (productLinks.length > 0) {
-    const appStoreIndex = productLinks.findIndex((link) => isAppStoreLink(link.url));
-    if (appStoreIndex > 0) {
-      return productLinks.slice(0, appStoreIndex + 1);
-    }
-
+    const appStoreLink = productLinks.find((link) => isAppStoreLink(link.url));
     const webLink = productLinks.find((link) => !isAppStoreLink(link.url));
-    if (appStoreIndex === 0 && webLink) {
-      return [webLink, productLinks[0]];
+    if (appStoreLink && webLink) {
+      return [appStoreLink, webLink];
     }
 
     return [productLinks[0]];
