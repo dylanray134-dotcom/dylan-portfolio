@@ -200,11 +200,11 @@
       "id": "location-tracker",
       "name": "Personal Location Tracker",
       "short": "Map-first visit tracker with geofences, categories, and exports.",
-      "description": "Native iOS Liquid Glass map app: save places, auto-record arrive/leave via geofences (manual backup), custom categories, Live Activities, CSV/Excel/PDF exports with map + time spent, and custom photo or Google Street View per place.",
+      "description": "Native iOS Liquid Glass map app: save places, auto-record arrive/leave via geofences (manual backup), custom categories, Live Activities, CSV/Excel/PDF exports with map + time spent, and custom photo or Google Street View per place. Now on the App Store.",
       "links": [
         {
-          "label": "TestFlight",
-          "url": "https://testflight.apple.com/join/qaSvDc93"
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/personal-location-tracker/id6811114675"
         },
         {
           "label": "GitHub",
@@ -217,16 +217,17 @@
         "Maps"
       ],
       "privacy": {
-        "summary": "Location is sensitive and stays under your control on your device, with optional private iCloud (CloudKit) sync. This portfolio site does not collect your location.",
+        "summary": "Visits, places, and photos stay on your device, with optional private iCloud (CloudKit) sync. There are no accounts and no developer server. This portfolio site does not collect your location.",
         "collects": [
-          "Device location when authorized",
-          "Place labels, categories, visit times, optional photos",
-          "Optional Street View fetch when you request it",
-          "Optional iCloud/CloudKit sync of your content"
+          "Device location when authorized, including in the background while the app is closed, to record arrive and leave events with geofences",
+          "Motion and fitness activity on the device",
+          "Place labels, categories, visit times, and optional photos",
+          "Optional iCloud (CloudKit) sync of your content"
         ],
         "does_not": [
           "Sell location data",
-          "Third-party analytics/ads",
+          "Use analytics, crash-reporting, advertising, or tracking SDKs",
+          "Track you across apps or websites",
           "Publish visits on this portfolio"
         ]
       }
@@ -258,17 +259,19 @@
         "Weather"
       ],
       "privacy": {
-        "summary": "Optional location only for place name and free weather. Radar tiles from WFAA via same-origin proxy. No accounts. Preferences in localStorage.",
+        "summary": "This policy covers both the DFW Radar web app and the DFW Radar iOS app (iOS version 1.0.0). Neither requires an account. Location is optional on the web and is used on iOS only while the app is in use, to fetch local weather. Radar tiles come from WFAA. Settings stay on your device.",
         "collects": [
-          "Optional device location if allowed",
-          "localStorage preferences",
-          "Standard hosting logs"
+          "Optional device location if allowed (web and iOS)",
+          "Preferences in localStorage (web) or on the device (iOS)",
+          "Standard hosting logs (web)"
         ],
         "does_not": [
           "Require location for radar",
-          "Accounts",
+          "Require an account or sign-in",
           "Sell personal data",
-          "Third-party ads"
+          "Show third-party ads",
+          "Use analytics, crash-reporting, or tracking SDKs (iOS)",
+          "Track you or use the advertising identifier (IDFA) (iOS)"
         ]
       }
     },
@@ -276,7 +279,7 @@
       "id": "finance",
       "name": "Finance",
       "short": "Personal finance on iPhone: balances, spending, budgets, and subscriptions.",
-      "description": "Finance is a native iPhone app for one person’s ledger. It shows account balances, spending by day, week, month, and year, and category totals. You can search transactions, import a bank-statement CSV, set monthly budgets, and see repeating charges. Notes about the ledger are computed on the device. On iOS 26 the interface uses Liquid Glass. It ships with a sample ledger so it works with no bank connected.",
+      "description": "Finance is a native iPhone app for one person\u2019s ledger. It shows account balances, spending by day, week, month, and year, and category totals. You can search transactions, import a bank-statement CSV, set monthly budgets, and see repeating charges. Notes about the ledger are computed on the device. On iOS 26 the interface uses Liquid Glass. It ships with a sample ledger so it works with no bank connected.",
       "links": [],
       "logo": "logos/finance.png",
       "tags": [
@@ -295,7 +298,7 @@
         "Liquid Glass on iOS 26, and a simpler material on earlier iOS"
       ],
       "privacy": {
-        "summary": "Finance keeps one person’s ledger on the iPhone. If the store is empty at launch, it writes a fictional sample ledger, which is not your banks. CSV import stays on the device. The app tries to copy the ledger into your private iCloud database, but this build does not promise that sync completes, so the ledger may stay on the phone only. It does not link a bank, sign you in with Google, or send the ledger to a Finance account server. This portfolio does not collect finance data.",
+        "summary": "Finance keeps one person\u2019s ledger on the iPhone. If the store is empty at launch, it writes a fictional sample ledger, which is not your banks. CSV import stays on the device. The app tries to copy the ledger into your private iCloud database, but this build does not promise that sync completes, so the ledger may stay on the phone only. It does not link a bank, sign you in with Google, or send the ledger to a Finance account server. This portfolio does not collect finance data.",
         "collects": [
           "On the phone: account name, institution label, last-four mask, account type, balance, and credit limit",
           "Transactions, monthly category budgets, and subscriptions stored with the ledger",
@@ -317,7 +320,7 @@
       "id": "menu",
       "name": "Menu App",
       "short": "Snap a photo of any restaurant menu and get a picture menu, with an image and description for every dish.",
-      "description": "Menu App reads a paper menu from your camera or photo library and turns it into a browsable picture menu. Each dish gets its own card with a photo, its price, and a description. It’s a native iOS 26 app built in SwiftUI with Apple’s Liquid Glass design, and it reads and organizes the menu on the device. Now in TestFlight beta (1.0.0, build 2). TestFlight beta: public testing opens once Apple’s beta review clears.",
+      "description": "Menu App reads a paper menu from your camera or photo library and turns it into a browsable picture menu. Each dish gets its own card with a photo, its price, and a description. It\u2019s a native iOS 26 app built in SwiftUI with Apple\u2019s Liquid Glass design, and it reads and organizes the menu on the device. Now in TestFlight beta (1.0.0, build 2). TestFlight beta: public testing opens once Apple\u2019s beta review clears.",
       "links": [
         {
           "label": "TestFlight beta",
@@ -344,7 +347,7 @@
         "Liquid Glass design with dark mode, Dynamic Type, and VoiceOver labels"
       ],
       "privacy": {
-        "summary": "Menu App turns a photo of a restaurant menu into a picture menu on your iPhone. The photo and the text read from it are processed on the device. Photos are never uploaded. There is no account or sign-in, no analytics, no ads, and no third-party SDKs. Saved menus and dish images stay on the phone. Deleting a menu in the app, or deleting the app, removes them. Current builds send nothing off the phone. A later version may send a dish’s name, description, and cuisine as text so a picture can be created. That is not turned on, and this policy will be updated when it is.",
+        "summary": "Menu App turns a photo of a restaurant menu into a picture menu on your iPhone. The photo and the text read from it are processed on the device. Photos are never uploaded. There is no account or sign-in, no analytics, no ads, and no third-party SDKs. Saved menus and dish images stay on the phone. Deleting a menu in the app, or deleting the app, removes them. Current builds send nothing off the phone. A later version may send a dish\u2019s name, description, and cuisine as text so a picture can be created. That is not turned on, and this policy will be updated when it is.",
         "collects": [
           "A menu photo from the camera or photo library, processed on the device and not uploaded",
           "Text read from that photo on the device",

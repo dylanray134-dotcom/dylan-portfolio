@@ -66,6 +66,8 @@ export const policyUpdated = "September 23, 2026";
 export const latchPolicyUpdated = "September 30, 2026";
 export const financePolicyUpdated = "October 2, 2026";
 export const menuPolicyUpdated = "October 9, 2026";
+export const dfwRadarPolicyUpdated = "December 3, 2026";
+export const locationTrackerPolicyUpdated = "December 3, 2026";
 
 export const projects: Project[] = raw.projects
   .filter((project) => !isOmitted(project))

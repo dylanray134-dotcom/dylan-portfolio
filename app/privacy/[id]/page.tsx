@@ -1,13 +1,17 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { DfwRadarPolicy } from "@/components/dfw-radar-policy";
 import { FinancePolicy } from "@/components/finance-policy";
 import { LatchPolicy } from "@/components/latch-policy";
+import { LocationTrackerPolicy } from "@/components/location-tracker-policy";
 import { MenuPolicy } from "@/components/menu-policy";
 import { PolicyLayout, PolicyList, PolicySection, policyLinkClass } from "@/components/policy-layout";
 import {
+  dfwRadarPolicyUpdated,
   financePolicyUpdated,
   getProject,
   latchPolicyUpdated,
+  locationTrackerPolicyUpdated,
   menuPolicyUpdated,
   projects,
 } from "@/lib/projects";
@@ -56,7 +60,11 @@ export default async function ProjectPrivacyPage({ params }: PrivacyPageProps) {
             ? financePolicyUpdated
             : project.id === "menu"
               ? menuPolicyUpdated
-              : undefined
+              : project.id === "dfw-radar"
+                ? dfwRadarPolicyUpdated
+                : project.id === "location-tracker"
+                  ? locationTrackerPolicyUpdated
+                  : undefined
       }
     >
       <PolicySection id="summary" title="Summary">
@@ -81,6 +89,8 @@ export default async function ProjectPrivacyPage({ params }: PrivacyPageProps) {
       {project.id === "latch" ? <LatchPolicy /> : null}
       {project.id === "finance" ? <FinancePolicy /> : null}
       {project.id === "menu" ? <MenuPolicy /> : null}
+      {project.id === "dfw-radar" ? <DfwRadarPolicy /> : null}
+      {project.id === "location-tracker" ? <LocationTrackerPolicy /> : null}
     </PolicyLayout>
   );
 }
