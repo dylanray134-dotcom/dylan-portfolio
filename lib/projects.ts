@@ -27,14 +27,17 @@ export type Project = {
 type RawProject = (typeof raw.projects)[number];
 
 /**
- * Link order for every project: App Store first, then the web app, then other
- * links (privacy, GitHub, ...). The sort is stable, so data order breaks ties.
+ * Link order for every project: App Store first, then a TestFlight beta link
+ * (which takes the App Store slot when there is no App Store link), then the
+ * web app, then other links (privacy, GitHub, ...). The sort is stable, so data
+ * order breaks ties.
  */
 function linkRank(url: string) {
   if (isAppStoreLink(url)) return 0;
-  if (isGitHubLink(url)) return 3;
-  if (isPrivacyLink(url) || /\/privacy(\/|$)/.test(url)) return 2;
-  return 1;
+  if (isTestFlightLink(url)) return 1;
+  if (isGitHubLink(url)) return 4;
+  if (isPrivacyLink(url) || /\/privacy(\/|$)/.test(url)) return 3;
+  return 2;
 }
 
 function orderLinks(links: ProjectLink[]) {
@@ -134,19 +137,32 @@ export function isAppStoreLink(url: string) {
   }
 }
 
+export function isTestFlightLink(url: string) {
+  try {
+    return new URL(url).hostname === "testflight.apple.com";
+  } catch {
+    return false;
+  }
+}
+
+function isStoreLink(url: string) {
+  return isAppStoreLink(url) || isTestFlightLink(url);
+}
+
 /**
  * Card actions. A live product link wins over GitHub and over a privacy URL.
- * The App Store link comes first (primary), followed by the web app link.
+ * The App Store link (or TestFlight beta link when there is no App Store link)
+ * comes first (primary), followed by the web app link.
  */
 export function cardLinks(project: Project) {
   const productLinks = project.links.filter(
     (link) => !isGitHubLink(link.url) && !isPrivacyLink(link.url),
   );
   if (productLinks.length > 0) {
-    const appStoreLink = productLinks.find((link) => isAppStoreLink(link.url));
-    const webLink = productLinks.find((link) => !isAppStoreLink(link.url));
-    if (appStoreLink && webLink) {
-      return [appStoreLink, webLink];
+    const storeLink = productLinks.find((link) => isStoreLink(link.url));
+    const webLink = productLinks.find((link) => !isStoreLink(link.url));
+    if (storeLink && webLink) {
+      return [storeLink, webLink];
     }
 
     return [productLinks[0]];

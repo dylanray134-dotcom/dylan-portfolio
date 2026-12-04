@@ -197,8 +197,12 @@
       "id": "hours-tracker",
       "name": "Hours Tracker",
       "short": "Track jobs, hours, and pay \u2014 web PWA and native iOS.",
-      "description": "Weekly and monthly timesheets with Google sign-in, private per-account Firestore data, clock in/out, history, reports, and CSV/Excel/PDF export. Web companion at hours-tracker-dylan.web.app; native iOS on TestFlight (internal).",
+      "description": "Weekly and monthly timesheets with Google sign-in, private per-account Firestore data, clock in/out, history, reports, and CSV/Excel/PDF export. Web companion at hours-tracker-dylan.web.app; native iOS app, now in public beta on TestFlight; App Store release coming soon.",
       "links": [
+        {
+          "label": "Join TestFlight beta",
+          "url": "https://testflight.apple.com/join/dKwFeUbd"
+        },
         {
           "label": "Open web app",
           "url": "https://hours-tracker-dylan.web.app"
@@ -219,7 +223,7 @@
         "iOS"
       ],
       "privacy": {
-        "summary": "Google Sign-In keeps jobs, hours, notes, and pay private to your account in Firestore. No public TestFlight join to advertise.",
+        "summary": "Google Sign-In keeps jobs, hours, notes, and pay private to your account in Firestore.",
         "collects": [
           "Google account identity",
           "Jobs, hours, pay, notes you enter"
