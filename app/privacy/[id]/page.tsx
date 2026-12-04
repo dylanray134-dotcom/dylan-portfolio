@@ -74,6 +74,10 @@ export default async function ProjectPrivacyPage({ params }: PrivacyPageProps) {
           <Link href="/privacy" className={policyLinkClass}>
             site privacy policy
           </Link>
+          . Use of this project is covered by the{" "}
+          <Link href="/terms" className={policyLinkClass}>
+            Terms of Service
+          </Link>
           .
         </p>
       </PolicySection>

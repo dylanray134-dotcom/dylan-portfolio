@@ -56,6 +56,7 @@ Sign in first with `firebase login` if the CLI is not already authenticated. Thi
 - Home page with the project index
 - `/projects/[id]` for each public project
 - `/privacy/[id]` for each public project, plus `/privacy` for this site
+- `/terms` for the site and app Terms of Service
 - Web app manifest, icons, theme color, and a service worker so the site can be added to a home screen
 - Projects are listed in `data/projects.json`
 - Link order on every project: App Store first (primary button; a TestFlight beta link takes that slot when there is no App Store link), then the web app, then other links (privacy, GitHub). `lib/projects.ts` enforces this order regardless of data order, and project cards show the App Store and web links in that order

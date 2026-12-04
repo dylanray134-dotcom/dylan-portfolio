@@ -13,6 +13,7 @@ export function PolicyLayout({
   backHref,
   backLabel,
   updated = policyUpdated,
+  dateLabel = "Last updated",
   contactLead = "Questions about this policy:",
   children,
 }: {
@@ -22,6 +23,7 @@ export function PolicyLayout({
   backHref: string;
   backLabel: string;
   updated?: string;
+  dateLabel?: string;
   contactLead?: string;
   children: ReactNode;
 }) {
@@ -39,7 +41,7 @@ export function PolicyLayout({
         <article className="mt-6 max-w-2xl">
           <p className="text-xs font-medium uppercase tracking-[0.28em] text-brass">{kicker}</p>
           <h1 className="mt-3 font-display text-4xl tracking-tight sm:text-6xl">{title}</h1>
-          <p className="mt-4 text-sm text-muted">Last updated {updated}</p>
+          <p className="mt-4 text-sm text-muted">{dateLabel} {updated}</p>
           {lede ? <p className="mt-6 text-lg leading-relaxed text-pretty text-muted">{lede}</p> : null}
           <div className="mt-8 space-y-10 text-base leading-relaxed">{children}</div>
           <section className="mt-10" aria-labelledby="contact-heading">
