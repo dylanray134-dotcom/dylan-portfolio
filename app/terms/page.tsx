@@ -143,8 +143,7 @@ export default function TermsPage() {
       <PolicySection id="governing-law" title="Governing law">
         <p>
           These terms are governed by the laws of the State of Texas, USA, without regard to its
-          conflict-of-law rules. Any dispute about them is to be brought in the state or federal
-          courts located in Texas, unless the law where you live requires otherwise.
+          conflict-of-law rules.
         </p>
       </PolicySection>
     </PolicyLayout>
