@@ -196,24 +196,16 @@
     {
       "id": "hours-tracker",
       "name": "Hours Tracker",
-      "short": "Track jobs, hours, and pay \u2014 web PWA and native iOS.",
-      "description": "Weekly and monthly timesheets with Google sign-in, private per-account Firestore data, clock in/out, history, reports, and CSV/Excel/PDF export. Web companion at hours-tracker-dylan.web.app; native iOS app, now in public beta on TestFlight; App Store release coming soon.",
+      "short": "Track jobs, hours, and pay on iOS and the web.",
+      "description": "Hours Tracker DW 1.3.0 is the native iOS App Store release for logging jobs, hours, and pay. Sign in with Apple or Google, or continue as a guest. Log hours by hand, use the Pro live timer, track more than one job, sync shifts to Apple Calendar, export CSV or PDF, and keep shift status on widgets and Live Activities. The web companion remains at hours-tracker-dylan.web.app.",
       "links": [
-        {
-          "label": "Join TestFlight beta",
-          "url": "https://testflight.apple.com/join/dKwFeUbd"
-        },
         {
           "label": "Open web app",
           "url": "https://hours-tracker-dylan.web.app"
         },
         {
-          "label": "GitHub (iOS)",
-          "url": "https://github.com/dylanray134-dotcom/hours-tracker-ios"
-        },
-        {
-          "label": "GitHub (web)",
-          "url": "https://github.com/dylanray134-dotcom/hours-tracker-web"
+          "label": "TestFlight",
+          "url": "https://testflight.apple.com/join/dKwFeUbd"
         }
       ],
       "logo": "logos/hours-tracker.png",
@@ -222,16 +214,29 @@
         "PWA",
         "iOS"
       ],
+      "features": [
+        "Manual hour logging with start, end, and unpaid break",
+        "Pro live timer for clocking a shift as it happens",
+        "Multi-job tracking with separate hours, rates, and history",
+        "Apple Calendar sync for logged shifts",
+        "CSV and PDF export",
+        "Widgets and Live Activities for shift status"
+      ],
       "privacy": {
-        "summary": "Google Sign-In keeps jobs, hours, notes, and pay private to your account in Firestore.",
+        "summary": "Use Hours Tracker as a guest, or sign in with Google or Sign in with Apple. Signed-in jobs, hours, notes, and pay stay private to your account. Hours Tracker DW also uses Apple in-app purchase, optional Apple Calendar sync, local photo backgrounds, and on-device widgets.",
         "collects": [
-          "Google account identity",
-          "Jobs, hours, pay, notes you enter"
+          "Google or Apple account identity when you sign in, including Hide My Email for Apple",
+          "Jobs, hours, pay, and notes you enter",
+          "Guest hours kept on the device or in the browser you used",
+          "Optional Apple Calendar access used only to sync logged shifts",
+          "Custom photo backgrounds you choose",
+          "Purchase status from Apple in-app purchase"
         ],
         "does_not": [
           "Share your hours with other users",
+          "Collect payment card data",
           "Sell personal data",
-          "Third-party ads"
+          "Show third-party ads"
         ]
       }
     },
