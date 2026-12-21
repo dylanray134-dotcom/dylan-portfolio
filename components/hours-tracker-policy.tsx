@@ -6,7 +6,7 @@ export function HoursTrackerPolicy() {
     <>
       <PolicySection id="ht-scope" title="What this policy covers">
         <p>
-          This policy covers Hours Tracker on the web and Hours Tracker DW, the native iOS app,
+          This policy covers Hours Tracker on the web and Hours Tracker Timesheet, the native iOS app,
           version 1.3.0.
         </p>
         <p>
@@ -41,7 +41,7 @@ export function HoursTrackerPolicy() {
 
       <PolicySection id="ht-purchases" title="Apple in-app purchases">
         <p>
-          Hours Tracker DW offers optional Pro upgrades through Apple In-App Purchase using
+          Hours Tracker Timesheet offers optional Pro upgrades through Apple In-App Purchase using
           StoreKit 2: Pro Monthly, Pro Yearly, and Pro Lifetime.
         </p>
         <p>
@@ -53,7 +53,7 @@ export function HoursTrackerPolicy() {
 
       <PolicySection id="ht-calendar" title="Apple Calendar sync">
         <p>
-          If you allow it, Hours Tracker DW can read and write events in Apple Calendar through
+          If you allow it, Hours Tracker Timesheet can read and write events in Apple Calendar through
           EventKit. That access is used solely to sync logged shifts to the Apple calendar you
           choose.
         </p>
@@ -76,7 +76,7 @@ export function HoursTrackerPolicy() {
 
       <PolicySection id="ht-widgets" title="Widgets and Live Activities">
         <p>
-          Hours Tracker DW widgets and Live Activities show shift status on the Home Screen, Lock
+          Hours Tracker Timesheet widgets and Live Activities show shift status on the Home Screen, Lock
           Screen, or Dynamic Island. The app and those widgets share status and data through
           on-device App Group storage.
         </p>

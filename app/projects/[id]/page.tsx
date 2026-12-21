@@ -146,7 +146,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </div>
           {project.id === "hours-tracker" ? (
             <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted">
-              Hours Tracker DW 1.3.0 is the App Store release. The App Store listing link will be
+              Hours Tracker Timesheet 1.3.0 is the App Store release. The App Store listing link will be
               added here when it is available. TestFlight remains available in the meantime.
             </p>
           ) : null}

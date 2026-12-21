@@ -197,7 +197,7 @@
       "id": "hours-tracker",
       "name": "Hours Tracker",
       "short": "Track jobs, hours, and pay on iOS and the web.",
-      "description": "Hours Tracker DW 1.3.0 is the native iOS App Store release for logging jobs, hours, and pay. Sign in with Apple or Google, or continue as a guest. Log hours by hand, use the Pro live timer, track more than one job, sync shifts to Apple Calendar, export CSV or PDF, and keep shift status on widgets and Live Activities. The web companion remains at hours-tracker-dylan.web.app.",
+      "description": "Hours Tracker Timesheet 1.3.0 is the native iOS App Store release for logging jobs, hours, and pay. Sign in with Apple or Google, or continue as a guest. Log hours by hand, use the Pro live timer, track more than one job, sync shifts to Apple Calendar, export CSV or PDF, and keep shift status on widgets and Live Activities. The web companion remains at hours-tracker-dylan.web.app.",
       "links": [
         {
           "label": "Open web app",
@@ -223,7 +223,7 @@
         "Widgets and Live Activities for shift status"
       ],
       "privacy": {
-        "summary": "Use Hours Tracker as a guest, or sign in with Google or Sign in with Apple. Signed-in jobs, hours, notes, and pay stay private to your account. Hours Tracker DW also uses Apple in-app purchase, optional Apple Calendar sync, local photo backgrounds, and on-device widgets.",
+        "summary": "Use Hours Tracker as a guest, or sign in with Google or Sign in with Apple. Signed-in jobs, hours, notes, and pay stay private to your account. Hours Tracker Timesheet also uses Apple in-app purchase, optional Apple Calendar sync, local photo backgrounds, and on-device widgets.",
         "collects": [
           "Google or Apple account identity when you sign in, including Hide My Email for Apple",
           "Jobs, hours, pay, and notes you enter",

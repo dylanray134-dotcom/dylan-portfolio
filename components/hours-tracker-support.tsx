@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "Are there widgets or Live Activities?",
-    a: "Hours Tracker DW includes widgets and Live Activities so you can see shift status without opening the full app.",
+    a: "Hours Tracker Timesheet includes widgets and Live Activities so you can see shift status without opening the full app.",
   },
 ];
 
@@ -35,7 +35,7 @@ export function HoursTrackerSupport() {
         Support
       </h2>
       <p className="mt-3 leading-relaxed text-muted">
-        Hours Tracker DW is the iOS app for logging work hours, tracking more than one job, and
+        Hours Tracker Timesheet is the iOS app for logging work hours, tracking more than one job, and
         keeping a timesheet you can export. For help, email{" "}
         <a className={policyLinkClass} href={`mailto:${owner.email}`}>
           {owner.email}
