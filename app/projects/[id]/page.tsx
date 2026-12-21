@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { HoursTrackerSupport } from "@/components/hours-tracker-support";
 import { ExternalLink, ghostButtonClass, solidButtonClass } from "@/components/links";
 import { Shell } from "@/components/shell";
 import {
@@ -143,7 +144,15 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <div className="mt-4">
             <ProjectLinks project={project} />
           </div>
+          {project.id === "hours-tracker" ? (
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted">
+              Hours Tracker DW 1.3.0 is the App Store release. The App Store listing link will be
+              added here when it is available. TestFlight remains available in the meantime.
+            </p>
+          ) : null}
         </section>
+
+        {project.id === "hours-tracker" ? <HoursTrackerSupport /> : null}
 
         <aside className="mt-12 max-w-3xl rounded-3xl border border-line bg-panel px-5 py-6 sm:px-7" aria-labelledby="privacy-heading">
           <h2 id="privacy-heading" className="font-display text-2xl tracking-tight">
