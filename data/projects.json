@@ -26,7 +26,7 @@
       "id": "motorcycle-catalog",
       "name": "Motorcycle Catalog",
       "short": "Verified Honda motorcycle catalog with real US factory colors and photos.",
-      "description": "Browse Honda motorcycles sold in the US by year and model. Verified factory colors with matching photos, search, compare, favorites, request a bike, and Home Screen / PWA install. Not an official Honda product. Native iOS companion on the App Store.",
+      "description": "Browse Honda motorcycles sold in the US by year and model. Verified factory colors with matching photos, search, compare, favorites, request a bike, and Home Screen / PWA install. Ask Siri for the newest bike added — for example, “What’s the newest bike added on Motorcycle Catalog?” or “What’s the newest bike added on Honda Catalog?” — and Siri speaks the bike and shows its photo. Not an official Honda product. Native iOS companion on the App Store.",
       "links": [
         {
           "label": "App Store",
@@ -70,7 +70,7 @@
       "id": "location-tracker",
       "name": "Personal Location Tracker",
       "short": "Map-first visit tracker with geofences, categories, and exports.",
-      "description": "Native iOS Liquid Glass map app: save places, auto-record arrive/leave via geofences (manual backup), custom categories, Live Activities, CSV/Excel/PDF exports with map + time spent, and custom photo or Google Street View per place. Now on the App Store.",
+      "description": "Native iOS Liquid Glass map app: save places, auto-record arrive/leave via geofences (manual backup), custom categories, Live Activities, CSV/Excel/PDF exports with map + time spent, and custom photo or Google Street View per place. Location Tracker Pro also adds Siri, Spotlight, and Shortcuts directions to saved places. Now on the App Store.",
       "links": [
         {
           "label": "App Store",
@@ -197,7 +197,7 @@
       "id": "hours-tracker",
       "name": "Hours Tracker",
       "short": "Track jobs, hours, and pay on iOS and the web.",
-      "description": "Hours Tracker Timesheet 1.3.0 is the native iOS App Store release for logging jobs, hours, and pay. Sign in with Apple or Google, or continue as a guest. Log hours by hand, use the Pro live timer, track more than one job, sync shifts to Apple Calendar, export CSV or PDF, and keep shift status on widgets and Live Activities. The web companion remains at hours-tracker-dylan.web.app.",
+      "description": "Hours Tracker Timesheet 1.3.0 is the native iOS App Store release for logging jobs, hours, and pay. Sign in with Apple or Google, or continue as a guest. Log hours by hand, use the Pro live timer, track more than one job, sync shifts to Apple Calendar, export CSV or PDF, and keep shift status on widgets and Live Activities. Hours Tracker Pro can also answer Siri queries for weekly and monthly hours worked and accrued pay using your Default Job, including short phrases like “Hours Tracker pay this week” and “Hours Tracker hours this month.” The web companion remains at hours-tracker-dylan.web.app.",
       "links": [
         {
           "label": "Open web app",
@@ -220,7 +220,8 @@
         "Multi-job tracking with separate hours, rates, and history",
         "Apple Calendar sync for logged shifts",
         "CSV and PDF export",
-        "Widgets and Live Activities for shift status"
+        "Widgets and Live Activities for shift status",
+        "Siri queries for weekly and monthly hours and accrued pay from your Default Job (Pro)"
       ],
       "privacy": {
         "summary": "Use Hours Tracker as a guest, or sign in with Google or Sign in with Apple. Signed-in jobs, hours, notes, and pay stay private to your account. Hours Tracker Timesheet also uses Apple in-app purchase, optional Apple Calendar sync, local photo backgrounds, and on-device widgets.",

@@ -26,6 +26,10 @@ const faqs = [
     q: "Are there widgets or Live Activities?",
     a: "Hours Tracker Timesheet includes widgets and Live Activities so you can see shift status without opening the full app.",
   },
+  {
+    q: "Can I ask Siri about my hours or pay?",
+    a: "With Hours Tracker Pro, Siri can tell you weekly and monthly hours worked and accrued pay from your Default Job. Try short phrases such as “Hours Tracker pay this week” or “Hours Tracker hours this month.”",
+  },
 ];
 
 export function HoursTrackerSupport() {
@@ -36,7 +40,8 @@ export function HoursTrackerSupport() {
       </h2>
       <p className="mt-3 leading-relaxed text-muted">
         Hours Tracker Timesheet is the iOS app for logging work hours, tracking more than one job, and
-        keeping a timesheet you can export. For help, email{" "}
+        keeping a timesheet you can export. With Pro, you can also ask Siri for weekly or monthly
+        hours and pay from your Default Job. For help, email{" "}
         <a className={policyLinkClass} href={`mailto:${owner.email}`}>
           {owner.email}
         </a>
